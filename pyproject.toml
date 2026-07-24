@@ -1,0 +1,23 @@
+[project]
+name = "laive-ai"
+version = "0.1.0"
+description = "스트리밍 AI 어시스턴트 - 실시간 발화 감지 및 리포트 생성"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic-settings>=2.6",
+    "numpy>=2.1",
+    "onnxruntime>=1.20",
+    "httpx>=0.28",
+    "soxr>=1.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "websockets>=13.1",
+    "sounddevice>=0.5",
+]
+
+[tool.uv]
+package = false

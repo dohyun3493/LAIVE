@@ -1,0 +1,37 @@
+# 주석은 반드시 별도 줄에 둔다.
+# gitignore 는 인라인 주석(경로 뒤 #)을 지원하지 않아, 같은 줄에 쓰면
+# 주석까지 경로의 일부로 취급되어 규칙이 동작하지 않는다.
+
+# ── 비밀 (절대 커밋 금지) ──
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ── 파이썬 ──
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# ── 런타임 산출물 ──
+# 잘라낸 음성 원본 (개인정보)
+dumps/
+# 전사 JSONL (발언 내용, 개인정보)
+data/
+*.wav
+
+# ── 모델 (tools/download_model.py 로 받는다) ──
+models/*.onnx
+
+# ── 노드 / 일렉트론 ──
+node_modules/
+dist/
+out/
+
+# ── 에디터 ──
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  // 한글 주석에 노란 테두리가 생기는 것을 끈다.
+  // VS Code 기본값은 비ASCII 문자를 전부 강조하는데(호모글리프 공격 방지용),
+  // 한글 주석을 쓰는 프로젝트에서는 읽기만 불편해진다.
+  "editor.unicodeHighlight.nonBasicASCII": false,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "editor.unicodeHighlight.invisibleCharacters": false,
+
+  "[python]": {
+    "editor.rulers": [88]
+  },
+  "files.encoding": "utf8",
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+}
